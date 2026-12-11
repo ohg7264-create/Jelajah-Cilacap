@@ -1,0 +1,6 @@
+{
+  "name": "Jelajah Cilacap — Direktori Wisata & UMKM",
+  "description": "Direktori wisata pesisir, sejarah, kuliner khas, dan UMKM lokal Kabupaten Cilacap lengkap dengan peta interaktif dan perencana rute Google Maps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
